@@ -29,6 +29,12 @@ gap_index = z(BNA infrastructure score) − z(bike mode share)     (standardized
 **Sample**: 2,243 BNA-rated U.S. cities · 277 matched to ACS bike commute (2019–2023) ·
 233 with full climate + EJ covariates (2023 cross-section).
 
+**Extended analyses.** Multi-year **panel fixed-effects** reveal the BNA effect is *between-city*,
+not within — a city raising its own score doesn't immediately raise ridership — while **LASSO**
+keeps BNA the dominant predictor. A **temporal-equity** panel (2017–2025, ~2,500 cities) shows the
+most-burdened communities stay lowest throughout, the gap never closing. **Quadrant transitions**
+(2019→2023) show 59% of cities stay put and 41% move (e.g. Demand-Despite → Success).
+
 ---
 
 ## Selected figures
@@ -67,9 +73,9 @@ gap_index = z(BNA infrastructure score) − z(bike mode share)     (standardized
 bike-ped-gap-series/
 ├── notebooks/
 │   ├── 00_data_collection/   01 ACS · 02 BNA · 03 EJScreen · 04 NOAA climate
-│   ├── 01_paper1_descriptive/  exploratory · choropleth · Moran's I · 04 gap & quadrants
-│   ├── 02_paper2_modeling/     determinant spatial-regression model
-│   └── 03_paper3_ej/           environmental-justice equity analysis
+│   ├── 01_paper1_descriptive/  exploratory · choropleth · Moran's I · gap & quadrants · gap dynamics
+│   ├── 02_paper2_modeling/     determinant spatial regression · panel FE + LASSO
+│   └── 03_paper3_ej/           equity gradient · temporal equity (BNA change by EJ tier)
 ├── src/                gap.py · census.py · bna.py · spatial.py
 ├── outputs/
 │   ├── figures/        fig01–fig21 (+ interactive HTML)
