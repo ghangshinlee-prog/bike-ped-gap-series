@@ -1,0 +1,46 @@
+name,gap_index,tail,bna_overall,bike_pct,quadrant
+"Anchorage municipality, Alaska",2.8499732703074625,infra_rich_underperformer,63.0,0.3344815868552734,Infrastructure-Rich Underperformers
+"St. Paul city, Minnesota",2.4152333162531416,infra_rich_underperformer,59.0,0.5772120353290414,Success Cities
+"Minneapolis city, Minnesota",2.284089670669067,infra_rich_underperformer,70.0,1.7715488148648113,Success Cities
+"New York city, New York",2.231011096824478,infra_rich_underperformer,67.0,1.5705046944105727,Success Cities
+"New York city, New York",2.231011096824478,infra_rich_underperformer,43.0,1.5705046944105727,Success Cities
+"New York city, New York",2.231011096824478,infra_rich_underperformer,56.0,1.5705046944105727,Success Cities
+"New York city, New York",2.231011096824478,infra_rich_underperformer,58.0,1.5705046944105727,Success Cities
+"New York city, New York",2.231011096824478,infra_rich_underperformer,40.0,1.5705046944105727,Success Cities
+"New York city, New York",2.231011096824478,infra_rich_underperformer,44.0,1.5705046944105727,Success Cities
+"Aurora city, Illinois",2.0248532986751475,infra_rich_underperformer,49.0,0.20662028252161077,Infrastructure-Rich Underperformers
+"Elizabeth city, New Jersey",1.6485234548635161,infra_rich_underperformer,41.0,0.0,Infrastructure-Rich Underperformers
+"New York city, New York",1.6420067706686696,infra_rich_underperformer,67.0,1.5705046944105727,Success Cities
+"New York city, New York",1.6420067706686696,infra_rich_underperformer,43.0,1.5705046944105727,Success Cities
+"New York city, New York",1.6420067706686696,infra_rich_underperformer,56.0,1.5705046944105727,Success Cities
+"New York city, New York",1.6420067706686696,infra_rich_underperformer,58.0,1.5705046944105727,Success Cities
+"New York city, New York",1.6420067706686696,infra_rich_underperformer,40.0,1.5705046944105727,Success Cities
+"New York city, New York",1.6420067706686696,infra_rich_underperformer,44.0,1.5705046944105727,Success Cities
+"Salt Lake City city, Utah",1.5193725957948212,infra_rich_underperformer,50.0,1.007850801643037,Success Cities
+"New York city, New York",1.5111169204118235,infra_rich_underperformer,67.0,1.5705046944105727,Success Cities
+"New York city, New York",1.5111169204118235,infra_rich_underperformer,43.0,1.5705046944105727,Success Cities
+"New York city, New York",1.5111169204118235,infra_rich_underperformer,56.0,1.5705046944105727,Success Cities
+"New York city, New York",1.5111169204118235,infra_rich_underperformer,58.0,1.5705046944105727,Success Cities
+"New York city, New York",1.5111169204118235,infra_rich_underperformer,40.0,1.5705046944105727,Success Cities
+"New York city, New York",1.5111169204118235,infra_rich_underperformer,44.0,1.5705046944105727,Success Cities
+"Thornton city, Colorado",1.5073178515323375,infra_rich_underperformer,41.0,0.19816633429908065,Infrastructure-Rich Underperformers
+"San Juan zona urbana, Puerto Rico",1.4658105216205777,infra_rich_underperformer,40.0,0.16457258600500047,Infrastructure-Rich Underperformers
+"Philadelphia city, Pennsylvania",1.4529909376241066,infra_rich_underperformer,58.0,1.8357673601638484,Success Cities
+"Milwaukee city, Wisconsin",1.4473361939356633,infra_rich_underperformer,45.0,0.6497225569390518,Success Cities
+"Detroit city, Michigan",1.4082656990988036,infra_rich_underperformer,42.0,0.4290196580649292,Infrastructure-Rich Underperformers
+"Spokane city, Washington",1.3850940676492458,infra_rich_underperformer,42.0,0.46153846153846156,Success Cities
+"Davis city, California",-4.2943917056220435,demand_despite_barriers,78.0,11.738471894984853,Success Cities
+"Cambridge city, Massachusetts",-4.040210814049116,demand_despite_barriers,72.0,10.830689356792616,Success Cities
+"Savannah city, Georgia",-2.0498290591339083,demand_despite_barriers,8.0,2.159351919347518,Demand Despite Barriers
+"Newton city, Massachusetts",-1.82136688685903,demand_despite_barriers,8.0,1.8387307107150621,Demand Despite Barriers
+"Mountain View city, California",-1.7824517214415967,demand_despite_barriers,31.0,3.8965448372278813,Success Cities
+"Chicago city, Illinois",-1.6471253080914177,demand_despite_barriers,8.0,1.5942020650218764,Demand Despite Barriers
+"Mount Vernon city, New York",-1.5665512427330455,demand_despite_barriers,2.0,0.9300573680245697,Demand Despite Barriers
+"Buffalo city, New York",-1.4287983900912666,demand_despite_barriers,8.0,1.2878045567202154,Demand Despite Barriers
+"Eugene city, Oregon",-1.4273927270512554,demand_despite_barriers,36.0,3.8574824013737734,Success Cities
+"Urban Honolulu CDP, Hawaii",-1.401698842086963,demand_despite_barriers,18.0,2.168219979973812,Demand Despite Barriers
+"Fort Collins city, Colorado",-1.3515496144055124,demand_despite_barriers,49.0,4.945025647588273,Success Cities
+"South Bend city, Indiana",-1.3167018535627697,demand_despite_barriers,7.0,1.0386448929911756,Demand Despite Barriers
+"Albany city, New York",-1.2892024081977524,demand_despite_barriers,10.0,1.2755864708109939,Demand Despite Barriers
+"Somerville city, Massachusetts",-1.1920109357754463,demand_despite_barriers,57.0,5.455888180409957,Success Cities
+"Flagstaff city, Arizona",-1.1620098767949747,demand_despite_barriers,43.0,4.127959768107844,Success Cities

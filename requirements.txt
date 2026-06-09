@@ -1,0 +1,33 @@
+# Infrastructure-Demand Gap Series — pip requirements
+# (conda users: see environment.yml; geospatial stack installs more cleanly via conda-forge)
+
+# Core data
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+pyarrow            # Parquet I/O
+
+# Geospatial
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.6
+fiona>=1.9
+
+# Spatial statistics / modeling
+libpysal
+esda               # Moran's I / LISA
+spreg              # Spatial regression (SLM / SEM)
+statsmodels>=0.14
+scikit-learn>=1.3
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+folium             # Interactive maps
+
+# Notebooks
+jupyterlab
+ipykernel
+
+# Data collection
+requests>=2.31
